@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Read the answers</title>
+<style>
+  :root { --paper: #e9f0ec; --line: #c3d3ca; --ink: #17243f; --soft: #51607a; --good: #0f6b4f; --bad: #b3261e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 system-ui, sans-serif; }
+  header { display: flex; gap: 24px; align-items: center; padding: 18px 32px; }
+  header progress { flex: 1; height: 8px; accent-color: var(--ink); }
+  main { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 8px 32px 140px; max-width: 1400px; margin: auto; }
+  h1 { font-size: 26px; line-height: 1.25; margin: 0 0 20px; text-wrap: balance; }
+  h2 { font-size: 15px; font-weight: 600; color: var(--soft); margin: 0 0 8px; }
+  #source { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 72vh; overflow: auto; border-top: 2px solid var(--ink); padding-top: 14px; }
+  #answer { font-size: 21px; line-height: 1.5; background: #fff; padding: 22px 26px; margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  footer { position: fixed; inset: auto 0 0; display: flex; gap: 14px; justify-content: center; padding: 18px; background: var(--paper); border-top: 1px solid var(--line); }
+  button { font: 600 17px system-ui, sans-serif; padding: 13px 26px; border: 2px solid var(--ink); background: none; color: var(--ink); cursor: pointer; border-radius: 4px; }
+  #good.on, #good:active { background: var(--good); border-color: var(--good); color: #fff; }
+  #bad.on, #bad:active { background: var(--bad); border-color: var(--bad); color: #fff; }
+  button:focus-visible { outline: 3px solid #2f6fed; outline-offset: 2px; }
+  kbd { font: inherit; opacity: .6; margin-left: 8px; }
+  @media (max-width: 800px) { main { grid-template-columns: 1fr; padding-inline: 18px; } #source { max-height: none; } }
+</style>
+<header><span id="count"></span><progress id="bar" value="0"></progress></header>
+<main>
+  <section><h1 id="question"></h1><h2>The answer to rate</h2><p id="answer"></p></section>
+  <section><h2>The source it had</h2><div id="source" tabindex="0"></div></section>
+</main>
+<footer>
+  <button id="back">Back<kbd>←</kbd></button>
+  <button id="good">Good<kbd>G</kbd></button>
+  <button id="bad">Bad<kbd>B</kbd></button>
+  <button id="next">Skip<kbd>→</kbd></button>
+</footer>
+<script>
+  const $ = id => document.getElementById(id);
+  let answers = [], at = 0;
+
+  function show() {
+    const row = answers[at], done = answers.filter(a => a.good !== null).length;
+    for (const key of ["question", "answer"]) $(key).textContent = row[key];
+    $("source").textContent = row.source || "This question has no source. Judge the answer by what you know.";
+    $("source").scrollTop = 0;
+    $("good").classList.toggle("on", row.good === true);
+    $("bad").classList.toggle("on", row.good === false);
+    $("count").textContent = done === answers.length ? "All read. Stop the program with Ctrl+C." : `${done} of ${answers.length} read`;
+    $("bar").max = answers.length;
+    $("bar").value = done;
+  }
+  function go(step) {
+    at = Math.min(answers.length - 1, Math.max(0, at + step));
+    show();
+  }
+  async function rate(good) {
+    const index = at;
+    const reply = await fetch("/label", {
+      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ index, good }),
+    }).catch(() => null);
+    if (!reply?.ok) return void ($("count").textContent = "Not saved. Is the program still running?");
+    answers[index].good = good;
+    go(1);
+  }
+  $("good").onclick = () => rate(true);
+  $("bad").onclick = () => rate(false);
+  $("back").onclick = () => go(-1);
+  $("next").onclick = () => go(1);
+  addEventListener("keydown", event => {
+    if (event.metaKey || event.ctrlKey || event.altKey) return;
+    const act = { g: () => rate(true), b: () => rate(false), ArrowLeft: () => go(-1), ArrowRight: () => go(1) }[event.key];
+    if (act) { event.preventDefault(); act(); }
+  });
+  fetch("/answers").then(r => r.json()).then(found => {
+    answers = found;
+    at = Math.max(0, answers.findIndex(a => a.good === null));
+    if (answers.length) show(); else $("count").textContent = "This run has no answers to read.";
+  });
+</script>
+</html>
