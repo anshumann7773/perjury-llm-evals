@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Test report</title>
+<style>
+  :root { --paper: #e9f0ec; --line: #c3d3ca; --ink: #17243f; --soft: #51607a; --good: #0f6b4f; --bad: #b3261e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+  main { max-width: 1160px; margin: auto; padding: 40px 28px 96px; }
+  h1 { font-size: 38px; line-height: 1.1; margin: 0 0 6px; }
+  h2 { font-size: 22px; margin: 52px 0 12px; }
+  p { max-width: 72ch; margin: 0 0 12px; }
+  .soft { color: var(--soft); }
+  .good { color: var(--good); } .bad { color: var(--bad); }
+  .measure { display: grid; grid-template-columns: minmax(130px, 210px) 1fr 200px; gap: 20px; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .scale { position: relative; height: 18px; background: linear-gradient(var(--line), var(--line)) 0 50% / 100% 1px no-repeat; }
+  .scale i { position: absolute; top: 5px; height: 8px; background: #9db3d6; border-radius: 4px; }
+  .scale b { position: absolute; top: 0; width: 4px; height: 18px; margin-left: -2px; background: var(--ink); }
+  .scale.middle::after { content: ""; position: absolute; left: 50%; top: -4px; height: 26px; border-left: 1px dashed var(--soft); }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 14px; }
+  select, input { font: inherit; color: inherit; padding: 8px 12px; border: 1px solid var(--soft); border-radius: 4px; background: #fff; }
+  input { flex: 1; min-width: 200px; }
+  :focus-visible { outline: 3px solid #2f6fed; outline-offset: 2px; }
+  details { border-bottom: 1px solid var(--line); }
+  summary { display: grid; grid-template-columns: 1fr auto; gap: 24px; padding: 12px 0; cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary:hover { background: #dfe9e3; }
+  .open { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; padding: 8px 0 28px; }
+  .open h3 { font-size: 15px; margin: 0 0 6px; color: var(--soft); }
+  .text { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .answer { background: #fff; padding: 16px 20px; margin-bottom: 14px; }
+  .source { max-height: 340px; overflow: auto; }
+  ul { margin: 0; padding: 0; list-style: none; }
+  @media (max-width: 760px) { .open { grid-template-columns: 1fr; } .measure { grid-template-columns: 1fr 120px; } .measure .scale { grid-row: 2; grid-column: 1 / -1; } }
+</style>
+<main id="page"></main>
+<script>
+  const data = /*DATA*/null;
+  const page = document.getElementById("page");
+  const percent = (x, sign) => (sign && x > 0 ? "+" : "") + Math.round(x * 100) + "%";
+
+  // Answers come from a model and may hold HTML, so everything goes in as text.
+  function make(tag, props = {}, ...children) {
+    const node = Object.assign(document.createElement(tag), props);
+    node.append(...children.filter(c => c !== null && c !== undefined));
+    return node;
+  }
+  const reach = 1.1 * Math.max(0.1, ...data.changes.flatMap(c => [Math.abs(c.low), Math.abs(c.high)]));
+  function measure(label, m, change = false) {
+    const at = x => (change ? (x / reach + 1) / 2 : x) * 100 + "%";
+    const bar = make("div", { className: "scale" + (change ? " middle" : "") }, make("i"), make("b"));
+    bar.children[0].style.cssText = `left:${at(m.low)};right:calc(100% - ${at(m.high)})`;
+    bar.children[1].style.left = at(m.value);
+    const text = `${percent(m.value, change)} (${percent(m.low, change)} to ${percent(m.high, change)})`;
+    return make("div", { className: "measure" }, make("span", {}, label), bar, make("span", {}, text));
+  }
+
+  page.append(
+    make("h1", {}, `${data.name}: ${new Set(data.rows.map(r => r.case)).size} questions`),
+    make("p", { className: "soft" }, "The dark mark is the measured share of answers that pass. The bar shows where the true share lies, 95 times in 100."),
+    ...data.checks.map(c => measure(c.name, c)),
+  );
+
+  const t = data.trial;
+  if (data.checks.some(c => c.name === "judge")) page.append(make("h2", {}, "Can the judge be trusted?"));
+  if (t) {
+    page.append(
+      make("p", {}, `Compared with ${t.labels} answers that a person rated.`),
+      measure("Passes good answers", t.passesGood),
+      measure("Catches bad answers", t.catchesBad),
+      measure("Good, says the judge", t.judgeSays),
+      measure("Good, corrected", t.peopleWouldSay),
+    );
+  } else if (data.checks.some(c => c.name === "judge")) {
+    page.append(make("p", {}, `Nobody knows yet: too few answers have a human label. Run "perjury label ${data.name}".`));
+  }
+
+  if (data.changes.length) {
+    page.append(
+      make("h2", {}, `What changed since ${data.against}`),
+      make("p", { className: "soft" }, "If a bar touches the dashed line, the difference may be luck. " + (data.changes.length > 1 ? `The verdicts are stricter than the bars, because ${data.changes.length} checks were compared at once.` : "")),
+      ...data.changes.map(c => measure(`${c.check}: ${c.verdict}`, c, true)),
+    );
+  }
+
+  const failed = row => Object.values(row.results).some(r => !r[0]);
+  const shows = { "Failed a check": failed, "All answers": () => true };
+  for (const { name } of data.checks) shows[`Failed ${name}`] = row => !row.results[name]?.[0];
+  for (const c of data.changes) {
+    shows[`${c.check} broke`] = row => c.broken.includes(row.case);
+    shows[`${c.check} fixed`] = row => c.fixed.includes(row.case);
+  }
+  shows["Judge and person disagree"] = row => row.label !== null && row.results.judge && row.results.judge[0] !== row.label;
+  const pick = make("select", { ariaLabel: "Which answers to show" }, ...Object.keys(shows).map(name => {
+    const count = data.rows.filter(shows[name]).length;
+    return make("option", { value: name, disabled: !count }, `${name} (${count})`);
+  }));
+  if (!data.rows.some(failed)) pick.value = "All answers";
+  const search = make("input", { type: "search", placeholder: "Search questions and answers" });
+  const list = make("div");
+  page.append(make("h2", {}, "The answers"), make("div", { className: "controls" }, pick, search), list);
+
+  function entry(row) {
+    const wrong = Object.keys(row.results).filter(name => !row.results[name][0]);
+    const box = make("details", {}, make("summary", {},
+      make("span", {}, row.question),
+      make("span", { className: wrong.length ? "bad" : "good" }, wrong.length ? `failed ${wrong.join(", ")}` : "passed"),
+    ));
+    box.addEventListener("toggle", () => {
+      if (box.children.length > 1) return;
+      const verdicts = Object.entries(row.results).map(([name, [passed, why, score]]) => {
+        const sure = score === null ? "" : ` (${percent(score)} sure it is good)`;
+        return make("li", { className: passed ? "good" : "bad" }, `${name}: ${passed ? "passed" : why || "failed"}${sure}`);
+      });
+      if (row.label !== null) verdicts.push(make("li", {}, `a person says: ${row.label ? "good" : "bad"}`));
+      box.append(make("div", { className: "open" },
+        make("div", {},
+          make("h3", {}, row.seconds ? `Answer, after ${row.seconds.toFixed(1)} seconds` : "Answer"),
+          make("div", { className: "text answer" }, row.answer || row.error || "No answer"),
+          make("ul", {}, ...verdicts)),
+        make("div", {}, make("h3", {}, "Source"), make("div", { className: "text source" }, row.source || "None given")),
+      ));
+    });
+    return box;
+  }
+  function draw() {
+    const words = search.value.toLowerCase();
+    const rows = data.rows.filter(shows[pick.value]).filter(r => `${r.question} ${r.answer}`.toLowerCase().includes(words));
+    list.replaceChildren(...(rows.length ? rows.map(entry) : [make("p", { className: "soft" }, "No answer fits. Try another word.")]));
+  }
+  pick.onchange = search.oninput = draw;
+  draw();
+</script>
+</html>
