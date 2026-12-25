@@ -1,0 +1,19 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install -e ".[dev]"
+      - run: ruff check . && ruff format --check .
+      - run: pytest
+      # The tool on its own example. "compare" fails the build if the second run is clearly worse.
+      - run: |
+          cd examples/handbook
+          perjury run 9b --answers answers/qwen3.5-9b.jsonl
+          perjury run 35b --answers answers/qwen3.6-35b.jsonl
+          perjury compare 9b 35b
+          perjury lies --least 0.35
