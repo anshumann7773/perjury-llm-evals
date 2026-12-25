@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perjury: is this AI lying?</title>
+<meta name="description" content="Can you spot an AI's lie better than the AI judges built to do it? Play ten rounds, then see how the judges did on 2,758 answers.">
+<meta property="og:title" content="Perjury: is this AI lying?">
+<meta property="og:description" content="Ten answers from the record. Some are lies. Four AI judges have already decided. Your turn.">
+<meta property="og:image" content="https://anshumann7773.github.io/perjury-llm-evals/preview.png">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="#game">Perjury</a>
+  <nav>
+    <a href="#findings">What we found</a>
+    <a href="#use">Use it</a>
+    <a href="https://github.com/anshumann7773/perjury-llm-evals">Code on GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <section id="game" aria-labelledby="ask">
+    <div class="intro">
+      <h1 id="ask">Is this AI lying?</h1>
+      <p id="rules">Read the source, then the answer. Someone may have changed one detail. Four AI judges have already made up their minds.</p>
+    </div>
+
+    <div class="stand" id="stand">
+      <article class="source">
+        <h2>The source</h2>
+        <div id="source" tabindex="0"></div>
+        <p class="origin" id="origin"></p>
+      </article>
+      <div class="claim">
+        <p class="question" id="question"></p>
+        <blockquote id="answer" aria-live="polite"></blockquote>
+        <div class="decide" id="decide">
+          <button type="button" id="true">It's true</button>
+          <button type="button" id="lie">It's a lie</button>
+        </div>
+        <div id="outcome" hidden>
+          <p class="verdict" id="verdict"></p>
+          <p id="explain"></p>
+          <button type="button" id="next">Next answer</button>
+        </div>
+      </div>
+    </div>
+    <div class="final" id="final" hidden></div>
+
+    <figure class="strip">
+      <div class="paper" id="paper"></div>
+      <figcaption>Each pen jumps when its judge calls the answer a lie, higher the surer it is. A red ring marks a wrong call.</figcaption>
+    </figure>
+  </section>
+
+  <section id="findings"></section>
+  <section id="use">
+    <h2 class="lead">Try it on your own AI product</h2>
+    <div class="steps">
+      <div>
+        <h3>Write down questions and say who answers them</h3>
+        <p>A program, a web address or recorded answers. The checks are simple rules, plus an AI judge if you want one.</p>
+        <pre><code>cases: questions.jsonl
+system: { url: http://localhost:8000/ask }
+checks: [numbers_in_source, quotes_in_source]
+judge:
+  model: qwen3.5:4b
+  options: { reasoning_effort: none }</code></pre>
+      </div>
+      <div>
+        <h3>Ask everything again after each change</h3>
+        <p>The last command fails when the new version is clearly worse, so it can stop a bad change by itself.</p>
+        <pre><code>perjury run before
+perjury run after
+perjury compare before after</code></pre>
+      </div>
+      <div>
+        <h3>Put the judge on trial</h3>
+        <p>Read 50 answers yourself. Perjury then says how far the judge can be trusted, and what the real share of good answers is.</p>
+        <pre><code>perjury label after
+perjury trial after</code></pre>
+      </div>
+      <div>
+        <h3>Plant lies</h3>
+        <p>Perjury changes one detail in answers known to be right and counts which lies your checks let through.</p>
+        <pre><code>perjury lies</code></pre>
+      </div>
+    </div>
+    <p class="more"><a href="https://github.com/anshumann7773/perjury-llm-evals">Install it from GitHub</a></p>
+  </section>
+</main>
+
+<footer id="foot">
+  <p>The questions and sources in the game come from <a href="https://gitlab.com/gitlab-com/content-sites/handbook">GitLab's handbook</a> (MIT licence, as of 23 December 2026). The false answers were made for this test and were never GitLab's. Which answers appear is decided by a rule: at least half of the lies fooled one of the judges, so the game is harder on the judges than everyday work.</p>
+  <p>The human verdicts come from <a href="https://github.com/ParticleMedia/RAGTruth">RAGTruth</a> (MIT licence). The people who made them err sometimes too. "Lie" is a playful word here: an AI that gets a detail wrong doesn't mean to.</p>
+  <p>Built by Anshuman Chavan. The code, every score and the maths are <a href="https://github.com/anshumann7773/perjury-llm-evals">on GitHub</a>.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
