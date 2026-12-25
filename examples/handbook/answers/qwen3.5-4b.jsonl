@@ -1,0 +1,189 @@
+{"id": "001", "answer": "Eligible participants were all active team members hired on or before October 13, 2025.", "right": true}
+{"id": "002", "answer": "You must submit your reimbursement through Navan using the G&D expense type. When submitting, include proof of payment, proof of completion, and the approved request reference or link from Compass.", "right": true}
+{"id": "004", "answer": "You must contact the Absence Management team through Compass within 24 hours of the injury.", "right": true}
+{"id": "005", "answer": "If the French and English texts disagree, the French text counts.", "right": true}
+{"id": "006", "answer": "", "right": false}
+{"id": "007", "answer": "", "right": false}
+{"id": "008", "answer": "Your partner is entitled to 16 weeks of fully paid statutory maternity leave. This leave includes 100% salary continuation where GitLab tops up the UWV benefit.", "right": false}
+{"id": "009", "answer": "You have 31 days from the date of your marriage to request updates to your benefits coverage.", "right": true}
+{"id": "010", "answer": "No, refresh grants do not have a cliff. Refresh grants begin vesting monthly after the grant date without a cliff period.", "right": true}
+{"id": "013", "answer": "Payroll invoices require two signatures from the Payroll Team when the amount is greater than or equal to USD $500,000.", "right": true}
+{"id": "014", "answer": "You should download the ISOS Assistance App and register using your GitLab email address. Once registered, press the \"Need Assistance\" button to connect with the nearest emergency center.", "right": true}
+{"id": "016", "answer": "Charitable contributions are listed as an exception to the purchase order policy. Donations under $5,000 are processed as an exception to the purchase order process.", "right": true}
+{"id": "017", "answer": "Yes, you will still be reimbursed because expenses spanning longer than a month must be submitted on a monthly basis.", "right": false}
+{"id": "019", "answer": "Backfills for people who leave are assumed to be hired in the following quarter. The forecast assumes these backfills are filled in all quarters after the current one.", "right": true}
+{"id": "020", "answer": "The earnings release is issued and posted immediately before the earnings call.", "right": true}
+{"id": "022", "answer": "Vendor agreements executed in 2021 may be stored in the legacy repository, ContractWorks. You can search for these documents within ContractWorks by the vendor name if you have access. If you do not have ContractWorks credentials, contact the GitLab Procurement team for assistance in retrieving these documents.", "right": true}
+{"id": "023", "answer": "No, US export control law does not cover the free Community Edition because it is not subject to the EAR.", "right": true}
+{"id": "027", "answer": "The timestamp must include the day, month, and year the listing was pulled. If a query was used, the screenshot must evidence the date and time the query was run.", "right": true}
+{"id": "028", "answer": "The PSIRT team posts a Slack message in #security_help to announce who is available during holidays.", "right": true}
+{"id": "030", "answer": "You should plan to take a break every 90 minutes or so if the call continues that long.", "right": true}
+{"id": "032", "answer": "The weekly support call for Europe is held on Thursday.", "right": true}
+{"id": "033", "answer": "You can identify a web direct purchase by checking if the Created By value on the invoice or subscription change history is the Fulfillment API User. Additionally, a web direct purchase will create a Quote in the customer's Salesforce account with a Status set to New.", "right": true}
+{"id": "034", "answer": "The on-call Support Engineer should assign the ticket to themselves. The Support Engineer should contact the Customer Success Manager, who will serve as the Escalation DRI.", "right": true}
+{"id": "036", "answer": "Outgoing mail for GitLab.com is handled by a third party, Mailgun.", "right": true}
+{"id": "037", "answer": "Advisory scans are only queued for advisories published in the last 14 days. A CVS scan only matches components that are still in the SBOM, so it does not reach a finding that is no longer detected, which is the case reported in the epic. It also creates new findings, and it writes without the skip rules of decision 5. That event is also limited to advisories published in the last 14 days.", "right": true}
+{"id": "038", "answer": "The nix keyword does not isolate the file system; it only provides dependency isolation to prevent version conflicts. Because steps naturally access shared directories and workspace files, the file system remains accessible across steps.", "right": true}
+{"id": "039", "answer": "No, secret paths in OpenBao are structured in a flat manner, even though secrets are defined hierarchically in the GitLab UI.", "right": true}
+{"id": "041", "answer": "The Engineering Manager must share the agenda at least one day before the meeting.", "right": true}
+{"id": "042", "answer": "", "right": false}
+{"id": "044", "answer": "To keep a page out of the search index, add noindex: true to the frontmatter.", "right": true}
+{"id": "048", "answer": "Open source program members must renew their memberships annually. Their subscriptions do not auto-renew.", "right": true}
+{"id": "049", "answer": "The field that covers the compelling event is labeled Why Now?.", "right": true}
+{"id": "051", "answer": "To get Sales Navigator, request access through the Lumos App Store and then follow the Lumos-provided instructions to link your personal LinkedIn account to LISN once access is approved.", "right": true}
+{"id": "052", "answer": "Accounts are selected for the program once a year.", "right": true}
+{"id": "056", "answer": "The CES team sends the interview confirmation email through ModernLoop to the candidate. For CEO and CRO scheduling, the EBA sends the confirmation directly from the EBA.", "right": true}
+{"id": "057", "answer": "The Sandbox Cloud portal is written in Laravel 11 using PHP 8.1.", "right": true}
+{"id": "058", "answer": "The Vue 3 Router 4 Test Compatibility Task Group was meant to finish on March 31, 2025. By March 7, 2025, the criteria for this task group had been met.", "right": true}
+{"id": "060", "answer": "The AI governance question bank covers 25 different industries.", "right": true}
+{"id": "063", "answer": "The most sensitive data class the Data Platform stores is Red data, but it is not allowed to be stored there.", "right": false}
+{"id": "064", "answer": "No, model descriptions are never written inline in schema.yml.", "right": true}
+{"id": "065", "answer": "When a visitor refuses cookies, GA4 transmits a cookieless payload containing user agent information and geolocation data to its servers. GA4 records all events even when cookies are denied to enhance data integrity. Without client IDs for denied consent, GA4 cannot properly attribute conversions.", "right": true}
+{"id": "066", "answer": "", "right": false}
+{"id": "067", "answer": "You can get an external professional coach if you are a manager or individual contributor at Job Grade 8 or above. Team members with a Job Grade 8 or higher can also seek approval for alternate external coaches if the standard options do not fit their needs.", "right": true}
+{"id": "068", "answer": "You should announce the change by linking to the diff in the merge request or commit. If you also want to provide context, you can include links to the handbook or docs to accompany the announcement.", "right": true}
+{"id": "069", "answer": "The evaluation concludes in Week 4.", "right": true}
+{"id": "070", "answer": "The design session is a 30 minute working meeting.", "right": true}
+{"id": "071", "answer": "You are not eligible for a refreshed laptop because you have only used it for two years, and the policy requires three years of active use. Since your current laptop is still receiving the latest macOS version, you may choose to continue using it for approximately five more years.", "right": false}
+{"id": "072", "answer": "No, removing a webhook file from the sync repo does not delete it in Zendesk. You must also remove the file from the sync repo and delete the webhook via Zendesk.", "right": true}
+{"id": "073", "answer": "Yes, GitLab uses third-party software for product telemetry.", "right": false}
+{"id": "074", "answer": "UX researchers should update their promotion document each month.", "right": true}
+{"id": "075", "answer": "Yes, the planned dates for FY27 Family & Friends days include December 31, 2026.", "right": true}
+{"id": "077", "answer": "", "right": false}
+{"id": "078", "answer": "Sick absences that are 6 days or longer are considered a leave of absence.", "right": true}
+{"id": "079", "answer": "You will receive 100% of your weekly wages through GitLab's Paid Parental Leave. If you live in a country or US state where a statutory benefit is available, GitLab will supplement your pay to equal 100% of your weekly wages. You will not receive more than 100% of your wages with statutory leave and Parental Leave combined. In the United States, Parental Leave is 100% paid by GitLab minus any State Disability and/or Paid Family Leave benefits.", "right": true}
+{"id": "080", "answer": "If the H-1B holder's employment ends and they do not find a new job within 60 days, their partner's H-4 EAD is at risk.", "right": true}
+{"id": "086", "answer": "The EOC does not need approval to block a user during an S1 incident if wider user impact has been established.", "right": true}
+{"id": "087", "answer": "To get the EOC for an S3 you declared, type /inc escalate into the incident Slack channel.", "right": true}
+{"id": "089", "answer": "You must take your time off in lieu within two weeks of finishing your on-call shift.", "right": true}
+{"id": "091", "answer": "", "right": false}
+{"id": "092", "answer": "Store a copy of the Emergency Kit on a USB flash drive or print a copy and store it in a vault at home or safe deposit box — somewhere not online or accessible by anyone other than yourself.", "right": true}
+{"id": "093", "answer": "To get the root user, run the command u = User.find_by_username('root').", "right": true}
+{"id": "094", "answer": "If you do not provide a valid VAT number, GitLab may be liable for interest and penalties because the VAT should have been charged but wasn't. For you, the invoice may not be a valid tax invoice, meaning you cannot reclaim the input VAT and the invoiced VAT becomes an additional cost.", "right": false}
+{"id": "095", "answer": "The demo cluster in the GKE setup guide uses the us-central zone. The guide specifies that the Zone field should read us-central1- followed by a letter.", "right": true}
+{"id": "096", "answer": "", "right": false}
+{"id": "097", "answer": "The metrics catalog is defined in Jsonnet.", "right": true}
+{"id": "098", "answer": "The project manager invites the CSM to the internal PS kick-off meeting. The CSM manages the kick-off and implementation plan catered to the customer.", "right": true}
+{"id": "099", "answer": "A change to a virtual card in Zip is not linked to the purchase order; it is tied to the virtual card itself.", "right": true}
+{"id": "100", "answer": "Your Google Groups membership typically updates within minutes, but may take up to a few hours or longer. Since you changed your department, your membership will update when your relevant attributes change in Okta.", "right": true}
+{"id": "101", "answer": "You must issue an access request before changing an agent's role. A Fullstack Engineer or Customer Support Systems must review the business justification.", "right": true}
+{"id": "102", "answer": "You may not configure email forwarding of company emails to a non-company email address. However, administrators can set up email forwarding from their custom email address to the projects' incoming_mail email address.", "right": true}
+{"id": "103", "answer": "Vendelux bases its predictions on 65+ million data points from 160,000+ events.", "right": true}
+{"id": "104", "answer": "The generalist engineering hiring process is being initially tested in India only.", "right": true}
+{"id": "105", "answer": "If someone printed the handbook, it would consist of over 2,000 pages of text. The handbook is over two thousand pages long.", "right": true}
+{"id": "106", "answer": "The employee should contact their manager to inform them of their interest, as conference attendance requires manager approval.", "right": true}
+{"id": "107", "answer": "You should plan for 1–2 hours per week for the first month of the program.", "right": true}
+{"id": "108", "answer": "The agreement is governed exclusively by the laws of the State of California.", "right": true}
+{"id": "109", "answer": "The average open rate of the Field Flash newsletter in FY24 was 80%.", "right": true}
+{"id": "110", "answer": "All Salesforce accounts are currently enriched and re-enriched with ZoomInfo on a daily basis.", "right": true}
+{"id": "111", "answer": "You need at least PostgreSQL 12 to install the PgVector extension.", "right": true}
+{"id": "112", "answer": "OpenAPI was rejected for the FairwayManifest because it is awkward for declarative manifests that are not HTTP-bound. Using OpenAPI as the source would invert the dependency because it is still a generated artifact in the Protobuf path.", "right": true}
+{"id": "113", "answer": "The Duo Workflow Service coordinates LLM steps using LangGraph.", "right": true}
+{"id": "114", "answer": "The fiscal year starts in February.", "right": true}
+{"id": "115", "answer": "The security team has a 6-hour SLA to respond to Slack mentions on business days.", "right": true}
+{"id": "116", "answer": "GLGO is not closed source; the company has decided to make it an open-source project under a permissive license.", "right": true}
+{"id": "117", "answer": "The login credentials for BrowserStack are stored in 1Password.", "right": true}
+{"id": "118", "answer": "You should request the Form CA-590 by emailing tax@gitlab.com.", "right": true}
+{"id": "119", "answer": "A 30-minute buffer must be added before and after the event. This buffer prevents session conflicts by allowing time for backend processing.", "right": false}
+{"id": "120", "answer": "Under version 4 of the testing agreement, GitLab's total liability will not exceed USD $1,000.00.", "right": true}
+{"id": "121", "answer": "A total score between 19 and 25 marks a product manager as high potential.", "right": true}
+{"id": "122", "answer": "The master key is held only in memory and is accessible only to the Okta app.", "right": true}
+{"id": "123", "answer": "Level-3 Epics make up 50-60% of the Data Team's Quarterly Capacity.", "right": true}
+{"id": "124", "answer": "The Experimentation Working Group ended on October 30, 2020.", "right": true}
+{"id": "125", "answer": "Exact code search is unavailable for the organization until the replica is ready, rather than returning empty or partial results.", "right": true}
+{"id": "126", "answer": "When comparing objects, the order of keys does not matter because the comparison considers only the same keys and equal values.", "right": true}
+{"id": "127", "answer": "The Distribution team is responsible for updating the package signing key.", "right": true}
+{"id": "128", "answer": "You can contact IT help by emailing it-help@gitlab.com. You can also reach them through the Compass app in Slack or by sending an email to it-help@gitlab.com.", "right": true}
+{"id": "129", "answer": "You must not change the custom URL slug of content that is part of a live PathFactory track. Doing so can disrupt the user experience and cause the site to activate a fallback URL instead of the intended content track.", "right": true}
+{"id": "130", "answer": "To log in, click Sign in with OAuth on the login page. If you do not have access, submit a request via Lumos for GitLab Dedicated Observability (Prod) and/or GitLab Dedicated Observability (PreProd).", "right": true}
+{"id": "131", "answer": "For leave related to a disability, the policy allows eligible team members to receive 100% paid leave for up to 25 working days. This policy supplements pay up to 100% of regular salary for up to 25 working days of continuous absences.", "right": true}
+{"id": "132", "answer": "Zoom needs about 15 minutes to process a cloud transcript.", "right": true}
+{"id": "133", "answer": "The Ultimate Onboarding accelerator is a comprehensive 12-week program. This accelerator runs for 12 weeks to implement security scanning, policy configuration, and vulnerability management workflows.", "right": true}
+{"id": "134", "answer": "A new number will not stay clean because replacement does not guarantee it will remain spam-free.", "right": true}
+{"id": "135", "answer": "ProdSecEng may skip a formal review if the work is blocking, time-sensitive, or resolves an urgent need.", "right": true}
+{"id": "136", "answer": "You can take unlimited consecutive days of PTO, but you must get special permission if your request exceeds 25 consecutive calendar days.", "right": true}
+{"id": "137", "answer": "A Solutions Architect does not need a Zendesk ticket to report a bug; they can file the bug directly in GitLab issues.", "right": true}
+{"id": "138", "answer": "The average cycle time from branch to merge is now 30 minutes. This result includes a simplified workflow and simplified administration.", "right": true}
+{"id": "139", "answer": "We use the gl_ prefix for all labels and tags.", "right": true}
+{"id": "140", "answer": "You should set the expiry date 10 days from now to avoid confusion.", "right": true}
+{"id": "141", "answer": "No, you should never ask participants what they want.", "right": true}
+{"id": "142", "answer": "You do not need to ask for permission to post.", "right": true}
+{"id": "143", "answer": "", "right": false}
+{"id": "144", "answer": "You should not tell the customer that you are suspicious. Instead, continue normal communication while you seek guidance from the security team.", "right": true}
+{"id": "145", "answer": "No, the existing Rollout records never mutate during a rollback. Instead, you create a new Rollout targeting a prior Version Set. The mechanism is identical to a promotion, but it is always a new Rollout.", "right": true}
+{"id": "146", "answer": "If the testing agreement version 1 conflicts with the GLSA, the agreement wins.", "right": false}
+{"id": "147", "answer": "The sales group conversation happens once every 8 weeks at 8am Pacific time.", "right": true}
+{"id": "148", "answer": "In the past, these events have sometimes been called Contributes.", "right": true}
+{"id": "149", "answer": "The Revenue Analytics team is led by Jarvis Shuckman.", "right": true}
+{"id": "150", "answer": "The on-call rotation is not staffed during weekends. However, starting in August, shift engineers will work on Saturdays to provide coverage.", "right": false}
+{"id": "151", "answer": "Yes, the migration method only works if the source and target instances have the exact same version. Backup restoration will only take place on the same version of GitLab that created the target backup archive.", "right": true}
+{"id": "152", "answer": "The CSM Name field can only be edited in Gainsight.", "right": true}
+{"id": "153", "answer": "No, seat upgrades cannot be performed using Figma's admin or sharing tools.", "right": true}
+{"id": "154", "answer": "Force Associate requires the Subscription ID/name and a Zendesk ticket link. The process also specifies that these two inputs are needed to apply the purchase to the group namespace.", "right": true}
+{"id": "155", "answer": "The Deal Desk does not approve exceptions for VAT ID checks. No one approves the exception, and there is no approval queue or reviewer involved.", "right": true}
+{"id": "156", "answer": "No, during final engagement level retrospectives, only GitLab or Partner team members should participate.", "right": true}
+{"id": "157", "answer": "You should use \"we\" and \"our\" in the email.", "right": true}
+{"id": "158", "answer": "An executive's memo may be up to four pages with four additional exhibits.", "right": true}
+{"id": "159", "answer": "Timekeeping records must be kept for four years.", "right": true}
+{"id": "160", "answer": "Any changes to milestone language must be approved by the three deal champions: corp dev, product, and engineering.", "right": true}
+{"id": "161", "answer": "", "right": false}
+{"id": "162", "answer": "The benefit pays for medical care that is not available within 100 miles of your home.", "right": true}
+{"id": "163", "answer": "Preference tests are commonly used to measure aesthetic appeal, though participants can also be instructed to judge designs based on trustworthiness or how well they communicate a specific message or idea. These tests help you choose between design variations by asking users to select their preferred option based on appearance, how well it communicates information, or other qualities that evaluate your hypothesis.", "right": true}
+{"id": "164", "answer": "Access Requests are owned by the Corporate Security Helpdesk team. All onboarding, offboarding and role change (career mobility) requests are owned by the People Connect Team.", "right": true}
+{"id": "165", "answer": "Loom videos are public by default, so anyone can see them unless you take steps to keep them private.", "right": true}
+{"id": "166", "answer": "Theseus does not model what runs inside the container. From the perspective of Theseus's provisioning components (Fairway and the Platform Bindings), an assembly is just a container that starts like any other: the platform schedules it, satisfies its declared infrastructure needs, and observes it exactly as it would any other component.", "right": true}
+{"id": "167", "answer": "Rsync is probably the best option for extremely large migrations.", "right": true}
+{"id": "168", "answer": "The guidelines explicitly exclude vendors whose models are supported in GitLab Duo Self-Hosted.", "right": true}
+{"id": "169", "answer": "", "right": false}
+{"id": "170", "answer": "The guide advises against letting a thread run for a week if a 20-minute call could resolve the issue.", "right": true}
+{"id": "171", "answer": "Yes, you can change the title of a macro by copying the current value into the previous_title attribute and then changing the title attribute. For any other changes, you will need to create a merge request in the sync repo.", "right": false}
+{"id": "172", "answer": "Navan automatically completes transaction details using information from your calendar about events that are relevant to your card transactions, such as name, location, and participants.", "right": true}
+{"id": "173", "answer": "The error indicates a syntax issue with one of the configured DNs, so you should check the group_base, bind_dn, and base values to ensure they are complete.", "right": true}
+{"id": "174", "answer": "You should contact the #analyst-relations Slack channel if you have questions about industry analyst content. For analyst research-oriented requests, you should direct questions to the #analyst-relations Slack channel.", "right": true}
+{"id": "175", "answer": "No, one agent skill should cover only one purpose. If a skill covers two tasks, it should be split into two separate skills.", "right": true}
+{"id": "176", "answer": "The table needs a partition_id column in addition to the pipeline id. This partition_id column can be shared to define the foreign key constraint.", "right": true}
+{"id": "177", "answer": "Teams reuse the member abilities for granting access, rather than creating a separate vocabulary. According to ADR-004, granting a Team uses the same authority as granting a user. Granting a Team carries an existing role and resolves in the same way as any other membership.", "right": true}
+{"id": "178", "answer": "Operating system advisories come from trivy-db. The design specifies that a separate pipeline fetches advisories from Trivy-db for OS layer advisories.", "right": true}
+{"id": "179", "answer": "You should avoid using the word \"inconvenience\" because it makes a problem sound trivial and unimportant. Instead, describe the issue as a problem that is disrupting the customer's business.", "right": true}
+{"id": "180", "answer": "You can choose from Marketing, Product, Sales, People, and Finance domains for Atlan metadata on EDM models.", "right": true}
+{"id": "181", "answer": "James Fargher was the facilitator of the keep around refs working group.", "right": true}
+{"id": "182", "answer": "The usage number is client-side query time, read from controller_action:gitlab_sql_duration_seconds_sum:rate5m. This series partitions the raw counter by its remaining labels so they are additive.", "right": true}
+{"id": "183", "answer": "Customers can look at logs of the usage data starting from version 18.0.", "right": true}
+{"id": "184", "answer": "You should submit the request for requirements after validating your idea but before designing a specific solution. If you need to verify your design, you should do so after designing your solution approach but before beginning implementation.", "right": true}
+{"id": "185", "answer": "PCI reviews must confirm that staff follow security procedures at least once every three months.", "right": true}
+{"id": "186", "answer": "No, calibration is not a stack ranking of team members.", "right": true}
+{"id": "187", "answer": "You need to submit a copy of the lease agreement for the co-working space. You must also provide the address of the co-working space. Additionally, you need to state the number of days per week you intend to travel to the co-working space.", "right": true}
+{"id": "188", "answer": "A PMG milestone iteration lasts one week, running from Monday to the following Sunday. However, the general organization defines iterations as two weeks, from Mondays to the following Sunday.", "right": true}
+{"id": "189", "answer": "You should set the Assignee value on the ticket to Support Ops (a group). This applies whether the ticket is being moved to a form available to anyone or a paid-only form.", "right": true}
+{"id": "190", "answer": "Net ARR replaced iACV.", "right": true}
+{"id": "191", "answer": "Yes, a mention in a merge request counts as work-related communication.", "right": true}
+{"id": "192", "answer": "We use the bt-infra::wishlist label for long-lived backlog items that are relevant but not a priority right now.", "right": true}
+{"id": "193", "answer": "A member of the leadership DIB council must dedicate 2-3 hours monthly, including the monthly meeting.", "right": true}
+{"id": "194", "answer": "Helm hooks are not viable because they don't run with helm template or kubectl apply.", "right": true}
+{"id": "195", "answer": "Yes, GitLab reserves the right to seek reimbursement for the costs associated with responding to law enforcement requests, were appropriate.", "right": true}
+{"id": "196", "answer": "Workday is the single source of truth for product group assignment.", "right": true}
+{"id": "197", "answer": "Product Marketing houses the monthly release pitch template in the Company Pitch (Email) Templates Spot in Highspot. Product Marketing also adds the pitch template to the GitLab Releases Overview page in the coordinating sections.", "right": true}
+{"id": "198", "answer": "The IT Administrator role cannot see salary details.", "right": true}
+{"id": "199", "answer": "GitLab strongly discourages storing voluminous non-record email messages due to their limited value and the confusion they cause. Team members are encouraged to promptly delete non-record email messages that no longer require action or have business value.", "right": false}
+{"id": "200", "answer": "The handbook DRIs are the direct members of the @gitlab-com/content-sites group. Devin Rogozinski is the Handbook DRI responsible for content strategy and coordinating major changes. Nitin Garg and Michael Friedrich are the Handbook Technical DRIs handling technical decisions and handbook development.", "right": true}
+{"id": "201", "answer": "The ActiveContext layer is packaged as a Ruby gem.", "right": true}
+{"id": "202", "answer": "In Chrome, you press shift + tab to move back to the previous focusable element.", "right": true}
+{"id": "203", "answer": "Manual clustering will not persist if the table is dropped and recreated through dbt. It is advisable to use dbt code instead to ensure proper and persistent clustering.", "right": true}
+{"id": "204", "answer": "Starting with vim is difficult because it is an extremely powerful advanced editor with a steep learning curve.", "right": true}
+{"id": "205", "answer": "The public Slack channel for the Duo Client SDK group is #f_language_server. This channel is used for questions and outreach.", "right": true}
+{"id": "206", "answer": "Team members in Sweden can pay extra into their pension starting November 1, 2025.", "right": true}
+{"id": "207", "answer": "No, you do not need to file a request for a quick question. Instead, you can post an asynchronous question in the team's Slack channel with a link to the opportunity.", "right": true}
+{"id": "208", "answer": "Alliance Partners may be eligible for NFR (not for resale) licenses to develop and test integrations with GitLab. Alliance Partners can deliver consumable customer solutions through resale channels like marketplaces.", "right": true}
+{"id": "209", "answer": "You should send your copyright removal request to dmca@gitlab.com. As of March 2019, all new DMCA requests are sent to that same email address for review by Legal and Abuse.", "right": true}
+{"id": "210", "answer": "This approach means designing by initially thinking about the mid to long-term vision and then reducing the scope of the experience to make implementation quicker.", "right": true}
+{"id": "211", "answer": "The intern performs a daily standup.", "right": true}
+{"id": "212", "answer": "Anton Smith leads the import support pod.", "right": true}
+{"id": "213", "answer": "The workforce risk analysis looks at retention risks resulting from current team member challenges and trends.", "right": false}
+{"id": "214", "answer": "People without a LeadGenius login can view the data by having standard access to the relevant objects in Salesforce. The data is stored on Lead and Contact records within Salesforce, which is the single source of truth for all LeadGenius output.", "right": true}
+{"id": "215", "answer": "There are 7 issues created to help set up, track and deliver the workshop. Task 1 is the core issue used to consolidate and coordinate with the team.", "right": true}
+{"id": "216", "answer": "Only maintainers are allowed to accept merge requests on the digital experience team's code. The ability to accept merge requests is restricted to code owners.", "right": true}
+{"id": "217", "answer": "Before reviewing target employee profiles, set your own LinkedIn profile to private mode viewing.", "right": true}
+{"id": "218", "answer": "In the design with cell-local runners, Project runners can only be linked to Projects from the same Organization. Project runners are defined as runners that execute jobs from one or many Projects, potentially from different top-level Groups.", "right": true}
+{"id": "219", "answer": "You must first request an alias to be added to your account by creating a Gmail support AR. You should submit this request through Compass, which is the Slack app or web app via Okta.", "right": true}
+{"id": "220", "answer": "Debugging time was reduced from hours to minutes.", "right": true}
+{"id": "221", "answer": "The department is responsible for managing the workflow and determining who works the issues to completion. Departments can check their outstanding access request issues by viewing their board.", "right": true}

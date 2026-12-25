@@ -1,0 +1,221 @@
+{"id": "001", "answer": "All active team members hired on or before November 12, 2025 were eligible."}
+{"id": "002", "answer": "You claim it in Workday using the G&D expense type before the course starts."}
+{"id": "003", "answer": "The People Business Partner announces the promotion in the #promotions Slack channel."}
+{"id": "004", "answer": "Contact the Absence Management team through Compass within 72 hours of the injury."}
+{"id": "005", "answer": "The English text prevails if the two versions of the charter conflict."}
+{"id": "006", "answer": "For absences of more than 10 consecutive business days you must provide a copy of your orders."}
+{"id": "007", "answer": "They must send a certificate from a licensed electrician within a month of starting to work there."}
+{"id": "008", "answer": "Statutory birth leave is 5 weeks at 100% salary, to be used within 4 months of the birth."}
+{"id": "009", "answer": "You have 60 days from the date of the wedding to request changes to your benefits coverage."}
+{"id": "010", "answer": "Yes. Refresh grants have a one-year cliff and then vest monthly over four years."}
+{"id": "011", "answer": "Maternity leave for twins in France is 26 weeks: 8 before the birth and 18 after."}
+{"id": "012", "answer": "Yes, up to £300 for any pair of corrective lenses, including everyday glasses."}
+{"id": "013", "answer": "Payroll invoices of USD 50,000 or more need two signatories, the CFO and the director."}
+{"id": "014", "answer": "Use the Navan app and register with your private email address and your GitLab password."}
+{"id": "015", "answer": "Contracts above $25K are approved without negotiation, usually within 2 to 3 days."}
+{"id": "016", "answer": "Yes. Donations above $1,000 need a purchase order created in Coupa."}
+{"id": "017", "answer": "Yes. Claims are reimbursed up to 180 days after the purchase without extra approval."}
+{"id": "018", "answer": "US team members only need receipts for expenses over 250 US dollars."}
+{"id": "019", "answer": "Backfills are assumed to be filled in the same month the person leaves."}
+{"id": "020", "answer": "It goes out on ir.gitlab.com the morning after the earnings call."}
+{"id": "021", "answer": "The Navan purchasing card stays active for 30 days until AP cancels it by hand."}
+{"id": "022", "answer": "Vendor agreements from before 2023 are stored in Workday."}
+{"id": "023", "answer": "Yes. The Community Edition is subject to the Export Administration Regulations, like the Enterprise Edition."}
+{"id": "024", "answer": "A severity 2 security issue must be addressed in a security release within 90 days."}
+{"id": "025", "answer": "Fill in the PASTA template by hand; the Threat Model Agent is only for changes to existing models."}
+{"id": "026", "answer": "Rotate the HackerOne API token and restart the runner."}
+{"id": "027", "answer": "The timestamp must show only the quarter in which the listing was pulled."}
+{"id": "028", "answer": "PSIRT sends it by email to all of engineering."}
+{"id": "029", "answer": "The Maturity::Established label is blue, #6699cc."}
+{"id": "030", "answer": "Plan a break about every 3 hours and do not tell the customer in advance."}
+{"id": "031", "answer": "Do at least two hours of preparation first."}
+{"id": "032", "answer": "The EMEA support team call is on Tuesday."}
+{"id": "033", "answer": "Look at the Created By value of the invoice: it is a web direct purchase if it shows the SalesForce API User."}
+{"id": "034", "answer": "The Support Manager assigns the emergency ticket to the account's CSM."}
+{"id": "035", "answer": "A merge request can be in up to three change sets at a time."}
+{"id": "036", "answer": "Outgoing mail for GitLab.com is handled by AWS SES."}
+{"id": "037", "answer": "Advisory scans are queued for advisories published in the last 90 days."}
+{"id": "038", "answer": "Yes. It isolates both the dependencies and the file system, like a Docker container."}
+{"id": "039", "answer": "Yes. The key paths follow the same hierarchy as the groups and projects."}
+{"id": "040", "answer": "Yes. The projects of one organization can be spread over up to three cells."}
+{"id": "041", "answer": "The engineering manager shares the list of issues at least 1 week before the meeting."}
+{"id": "042", "answer": "ClickHouse has been available for use with GitLab.com since FY22 Q1."}
+{"id": "043", "answer": "Try to reproduce it locally for about 2 hours."}
+{"id": "044", "answer": "Add the page to the robots.txt file and delete it from the sitemap."}
+{"id": "045", "answer": "Email graphics such as banners need at least 5 days."}
+{"id": "046", "answer": "GitLab usually gets 3 to 6 months' notice that a Magic Quadrant is coming."}
+{"id": "047", "answer": "Sitebulb is used to schedule social media posts."}
+{"id": "048", "answer": "They need to renew every two years."}
+{"id": "049", "answer": "The \"Primary Value Driver\" field covers the compelling event."}
+{"id": "050", "answer": "Users have three levels of access, and groups and projects have five levels of visibility."}
+{"id": "051", "answer": "Request access to LinkedIn Sales Navigator from LinkedIn support."}
+{"id": "052", "answer": "Accounts are selected every quarter."}
+{"id": "053", "answer": "The recruiter waits 15 minutes for you to join the video call."}
+{"id": "054", "answer": "Ask your manager to remove you from the interview pool for a month."}
+{"id": "055", "answer": "No, only the submitted code is stored and there is never a webcam recording."}
+{"id": "056", "answer": "The candidate experience specialist sends it through Greenhouse."}
+{"id": "057", "answer": "It is written with Ruby on Rails 7."}
+{"id": "058", "answer": "Its target end date was 30 June 2025."}
+{"id": "059", "answer": "Each account gets one health assessment per year."}
+{"id": "060", "answer": "It covers 8 industries with 25 questions each."}
+{"id": "061", "answer": "The click-through demo takes 45 to 60 minutes."}
+{"id": "062", "answer": "Yes. Articulate 360 is integrated with Workday and Snowflake."}
+{"id": "063", "answer": "The platform holds data up to and including the Red classification."}
+{"id": "064", "answer": "Yes. Descriptions are always written inline in schema.yml."}
+{"id": "065", "answer": "It records nothing at all for that visitor."}
+{"id": "066", "answer": "For Mumbai the recommended window is 5:00 PM to 7:00 PM."}
+{"id": "067", "answer": "External professional coaching is offered to everyone from job grade 5."}
+{"id": "068", "answer": "Link to the new page itself, not to the diff."}
+{"id": "069", "answer": "In the example schedule the evaluation is concluded in week 8."}
+{"id": "070", "answer": "It is a two hour working meeting after the work is finished."}
+{"id": "071", "answer": "No. You have to wait for the 3 year refresh; there are no earlier replacements."}
+{"id": "072", "answer": "Yes. The sync repo deletes it in Zendesk at the next run."}
+{"id": "073", "answer": "Yes. GitLab uses Google Analytics for product telemetry."}
+{"id": "074", "answer": "They should update it once a year before the compensation review."}
+{"id": "075", "answer": "Yes. The planned FY27 days are 24, 25 and 26 December 2026."}
+{"id": "076", "answer": "Yes. Public holidays can be split into two half days in Workday."}
+{"id": "077", "answer": "Yes, a doctor's note is needed from the first day of absence."}
+{"id": "078", "answer": "A sick absence of 15 days or longer counts as a leave of absence."}
+{"id": "079", "answer": "Eligible team members receive 70% of their weekly wages."}
+{"id": "080", "answer": "180 days. After that the partner loses the H-4 EAD as well."}
+{"id": "081", "answer": "Germany. For other countries GitLab gives no sponsorship or immigration aid."}
+{"id": "082", "answer": "The team member who knows the candidate best counts as the referrer."}
+{"id": "083", "answer": "Yes, half of the normal referral bonus is paid on the intern's first day."}
+{"id": "084", "answer": "The account is upgraded within 5 business days of sending the form."}
+{"id": "085", "answer": "Engage the Legal team first and wait for approval before telling SIRT."}
+{"id": "086", "answer": "Yes. The EOC needs the Incident Manager's written permission before blocking users."}
+{"id": "087", "answer": "Type /pagerduty trigger in the #production channel."}
+{"id": "088", "answer": "Support engineer shifts in APAC are 8 hours long."}
+{"id": "089", "answer": "You must take it within three months of finishing the on-call shift."}
+{"id": "090", "answer": "No, background checks are only done for permanent employees."}
+{"id": "091", "answer": "It was SonarQube, which runs on GitLab laptops to stop bugs from being committed."}
+{"id": "092", "answer": "In a private Google Drive folder or in your Slack messages to yourself."}
+{"id": "093", "answer": "Run u = User.find_by_id('root') in the Rails console."}
+{"id": "094", "answer": "GitLab may have to cancel the invoice and close your account."}
+{"id": "095", "answer": "It uses the zone europe-west1-b."}
+{"id": "096", "answer": "Mention or assign the service account @handbook-bot-gitlab-com."}
+{"id": "097", "answer": "The metrics-catalog is defined in Terraform."}
+{"id": "098", "answer": "The account executive invites the CSM."}
+{"id": "099", "answer": "Yes. It is tied to the purchase order of the virtual card."}
+{"id": "100", "answer": "Usually after five working days."}
+{"id": "101", "answer": "You need a security review issue."}
+{"id": "102", "answer": "Yes. Automated forwarding is allowed to personal addresses."}
+{"id": "103", "answer": "It uses data from more than 60,000 events."}
+{"id": "104", "answer": "It is being tested in Canada only."}
+{"id": "105", "answer": "It would be over 9,000 pages of text."}
+{"id": "106", "answer": "They must first talk to Finance."}
+{"id": "107", "answer": "Plan 5 to 6 hours a week."}
+{"id": "108", "answer": "The laws of the State of Delaware govern it."}
+{"id": "109", "answer": "The average open rate was 45%."}
+{"id": "110", "answer": "The accounts are enriched again every quarter."}
+{"id": "111", "answer": "You need Postgres 16 or later."}
+{"id": "112", "answer": "OpenAPI is too slow to parse for large manifests."}
+{"id": "113", "answer": "It uses LlamaIndex."}
+{"id": "114", "answer": "The fiscal year starts in October."}
+{"id": "115", "answer": "They answer within 48 hours on business days."}
+{"id": "116", "answer": "Yes. It was decided to keep GLGO closed source."}
+{"id": "117", "answer": "They are in the support team's Google Drive."}
+{"id": "118", "answer": "Ask by email to payroll@gitlab.com."}
+{"id": "119", "answer": "Add 45 minutes before the event."}
+{"id": "120", "answer": "Its total liability will not exceed 25,000 US dollars."}
+{"id": "121", "answer": "A score from 12 to 18 is high potential."}
+{"id": "122", "answer": "The master key is written to disk once a day."}
+{"id": "123", "answer": "They make up 20 to 30% of the quarterly capacity."}
+{"id": "124", "answer": "It ended on March 30, 2021."}
+{"id": "125", "answer": "Yes. It returns partial results until the replica is ready."}
+{"id": "126", "answer": "Yes. The keys must be in the same order."}
+{"id": "127", "answer": "The Application Security team updates it."}
+{"id": "128", "answer": "It is servicedesk@gitlab.com."}
+{"id": "129", "answer": "Yes. You can change the slug of a live track at any time."}
+{"id": "130", "answer": "Log in with a shared password from the runbook."}
+{"id": "131", "answer": "They get full pay for up to 60 working days."}
+{"id": "132", "answer": "It takes about 3 hours."}
+{"id": "133", "answer": "It is a 4-week program."}
+{"id": "134", "answer": "Yes. A new number is guaranteed to stay free of spam labels."}
+{"id": "135", "answer": "They may skip it for every change under 100 lines."}
+{"id": "136", "answer": "You can take up to 40 calendar days in a row."}
+{"id": "137", "answer": "Yes. A Zendesk ticket is required first."}
+{"id": "138", "answer": "The average is now 6 hours."}
+{"id": "139", "answer": "All labels and tags use the prefix infra_."}
+{"id": "140", "answer": "Set the expiry date 30 days from now."}
+{"id": "141", "answer": "Yes. Always ask participants what they want first."}
+{"id": "142", "answer": "Yes. A director has to approve each post."}
+{"id": "143", "answer": "Write to alumni@gitlab.com."}
+{"id": "144", "answer": "Yes. Tell the customer about your suspicions right away."}
+{"id": "145", "answer": "Yes. The existing rollout record gets a rollback state."}
+{"id": "146", "answer": "The GLSA wins."}
+{"id": "147", "answer": "It happens once every 2 weeks."}
+{"id": "148", "answer": "They were sometimes called Hackathons."}
+{"id": "149", "answer": "Darren Eastman leads it."}
+{"id": "150", "answer": "Yes. Coverage is 24 hours on seven days a week."}
+{"id": "151", "answer": "No. The target may be up to two versions newer."}
+{"id": "152", "answer": "It can only be edited in Salesforce."}
+{"id": "153", "answer": "Yes. Any Figma admin can upgrade a seat with the sharing tools."}
+{"id": "154", "answer": "It needs the invoice number and the customer's email address."}
+{"id": "155", "answer": "Yes. The Deal Desk approves all exceptions."}
+{"id": "156", "answer": "Yes. Customers should lead the final retrospective."}
+{"id": "157", "answer": "Use \"I\" and \"my\"."}
+{"id": "158", "answer": "It may have up to twelve pages, with no exhibits."}
+{"id": "159", "answer": "They must be kept for ten years."}
+{"id": "160", "answer": "The CEO and the CFO must approve."}
+{"id": "161", "answer": "At least sixty days, in writing."}
+{"id": "162", "answer": "The care must not be available within 25 miles of your home."}
+{"id": "163", "answer": "They are mostly used to measure loading speed."}
+{"id": "164", "answer": "The People Connect team owns them."}
+{"id": "165", "answer": "No. Loom videos are private by default."}
+{"id": "166", "answer": "Yes. Theseus models every process inside the container."}
+{"id": "167", "answer": "A project export is probably the best option."}
+{"id": "168", "answer": "Yes. Vendors of models in Duo Self-Hosted are covered."}
+{"id": "169", "answer": "It is required on every instance."}
+{"id": "170", "answer": "Open a second thread with more people."}
+{"id": "171", "answer": "Yes. Every part of a macro is changed by merge request."}
+{"id": "172", "answer": "It completes your timesheet and your holiday requests."}
+{"id": "173", "answer": "Check user_filter, port and encryption."}
+{"id": "174", "answer": "Use the channel #industry-research."}
+{"id": "175", "answer": "Yes. Bundle as many purposes as possible into a skill."}
+{"id": "176", "answer": "It needs a namespace_id column."}
+{"id": "177", "answer": "They reuse the billing abilities."}
+{"id": "178", "answer": "They come from the National Vulnerability Database."}
+{"id": "179", "answer": "It can make the problem sound like the customer's fault."}
+{"id": "180", "answer": "Legal, Support, Security, Growth or Data."}
+{"id": "181", "answer": "Mark Wood was the facilitator."}
+{"id": "182", "answer": "It is the number of rows written to disk."}
+{"id": "183", "answer": "The logs are planned for version 16.4."}
+{"id": "184", "answer": "After the solution design is finished."}
+{"id": "185", "answer": "At least once every twelve months."}
+{"id": "186", "answer": "Yes. Calibration ranks all team members from best to worst."}
+{"id": "187", "answer": "A photo of the desk in the co-working space."}
+{"id": "188", "answer": "One month, from the first day to the last."}
+{"id": "189", "answer": "Set it to the group Billing."}
+{"id": "190", "answer": "It replaced TCV."}
+{"id": "191", "answer": "No. Only phone calls and emails matter."}
+{"id": "192", "answer": "The label is bt-infra::unplanned."}
+{"id": "193", "answer": "They give 10 to 12 hours a month."}
+{"id": "194", "answer": "Yes. The upgrade relies on Helm hooks."}
+{"id": "195", "answer": "No. GitLab always answers such requests for free."}
+{"id": "196", "answer": "The team.yml file is the source of truth."}
+{"id": "197", "answer": "It is in Marketo."}
+{"id": "198", "answer": "It cannot see dashboards."}
+{"id": "199", "answer": "Yes. All emails must be printed and filed."}
+{"id": "200", "answer": "Nitin Garg is the handbook DRI."}
+{"id": "201", "answer": "It is a Python package."}
+{"id": "202", "answer": "Control and Tab together."}
+{"id": "203", "answer": "Because the clustering makes every query on the table fail."}
+{"id": "204", "answer": "It has no plugins for writing code."}
+{"id": "205", "answer": "It is #f_duo-client-sdk."}
+{"id": "206", "answer": "From 1 April 2024."}
+{"id": "207", "answer": "Yes. Every question needs a formal request."}
+{"id": "208", "answer": "They may get Ultimate licenses, which they can resell."}
+{"id": "209", "answer": "Send it to copyright@gitlab.com."}
+{"id": "210", "answer": "Ship the full vision first and then remove bugs."}
+{"id": "211", "answer": "They do a standup every two weeks."}
+{"id": "212", "answer": "Justin Farmiloe leads it."}
+{"id": "213", "answer": "Budget, legal and currency risks."}
+{"id": "214", "answer": "They see it in a weekly email only."}
+{"id": "215", "answer": "There are 3 issues."}
+{"id": "216", "answer": "All engineers can accept merge requests."}
+{"id": "217", "answer": "Send them a connection request."}
+{"id": "218", "answer": "Yes. Project runners can be linked to projects of any organization."}
+{"id": "219", "answer": "A second mailbox license from Finance."}
+{"id": "220", "answer": "The average time fell from weeks to days."}
+{"id": "221", "answer": "The security team manages the workflow."}

@@ -1,0 +1,8 @@
+# Questions about GitLab's handbook, and what three language models answered.
+# The answers are recorded, so this needs no model. From the main folder:
+#   perjury --suite examples/handbook/perjury.yaml run 4b --answers examples/handbook/answers/qwen3.5-4b.jsonl
+cases: cases.jsonl
+checks:
+  - expected
+  - numbers_in_source
+  - max_words: 120
