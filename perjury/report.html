@@ -67,8 +67,8 @@
   if (t) {
     page.append(
       make("p", {}, `Compared with ${t.labels} answers that a person rated.`),
-      measure("Passes good answers", t.passesGood),
-      measure("Catches bad answers", t.catchesBad),
+      t.passesGood ? measure("Passes good answers", t.passesGood) : make("p", {}, "None of them is good, so nobody knows yet how many good answers the judge passes."),
+      t.catchesBad ? measure("Catches bad answers", t.catchesBad) : make("p", {}, "None of them is bad, so nobody knows yet how many bad answers the judge catches."),
       measure("Good, says the judge", t.judgeSays),
       measure("Good, corrected", t.peopleWouldSay),
     );

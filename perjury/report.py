@@ -71,8 +71,8 @@ def _trial(rows: list[Row], labels: Labels) -> dict | None:
     return {
         "labels": a.good + a.bad,
         "kappa": a.kappa,
-        "passesGood": _span(a.passes_good),
-        "catchesBad": _span(a.catches_bad),
+        "passesGood": _span(a.passes_good) if a.good else None,
+        "catchesBad": _span(a.catches_bad) if a.bad else None,
         "judgeSays": _span(found.judge_says),
         "peopleWouldSay": _span(found.people_would_say),
     }

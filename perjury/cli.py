@@ -128,8 +128,8 @@ def do_trial(suite: Suite, args: argparse.Namespace) -> int:
     result = trial(read_run(suite, args.name), Labels(suite.folder / LABELS))
     a = result.agreement
     print(f"The judge against {a.good + a.bad} human labels")
-    print(f"  passes good answers   {a.passes_good}")
-    print(f"  catches bad answers   {a.catches_bad}")
+    print(f"  passes good answers   {a.passes_good if a.good else 'unknown, none of the labelled answers is good'}")
+    print(f"  catches bad answers   {a.catches_bad if a.bad else 'unknown, none of the labelled answers is bad'}")
     print(f"  kappa                 {a.kappa:.2f}  (0 is guessing, 1 is full agreement)")
     print(f"Share of good answers in {args.name}")
     print(f"  the judge says        {result.judge_says}")

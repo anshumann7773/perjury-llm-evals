@@ -41,6 +41,9 @@ the content, or makes unsupported extrapolations beyond what is explicitly state
 ### Scoring Schema: If the last assistant's text meets the criteria, return 'yes'; otherwise, return 'no'."""
 
 
+STYLES = ("plain", "guardian")
+
+
 @dataclass(frozen=True)
 class Verdict:
     passed: bool
@@ -50,8 +53,6 @@ class Verdict:
 
 class Judge:
     def __init__(self, model: Model, prompt: str = QUESTION, style: str = "plain", threshold: float = 0.5):
-        if style not in ("plain", "guardian"):
-            raise ValueError(f"unknown judge style {style!r}, use plain or guardian")
         self.model, self.prompt, self.style, self.threshold = model, prompt, style, threshold
 
     def __call__(self, question: str, answer: str, source: str) -> Verdict:

@@ -43,7 +43,8 @@ def run(suite: Suite, workers: int = 4, watch: Callable[[Row], None] = lambda ro
         except Exception as problem:  # A crash of the system under test is a result, not the end of the run
             answer, error = "", str(problem) or type(problem).__name__
         seconds = time.perf_counter() - start
-        row = Row(case.id, repeat, answer, round(seconds, 3), error, check(suite, case, answer))
+        results = no_answer(suite, error) if error else check(suite, case, answer)
+        row = Row(case.id, repeat, answer, round(seconds, 3), error, results)
         watch(row)
         return row
 
@@ -64,6 +65,12 @@ def rate(suite: Suite, file: Path, workers: int = 4) -> list[Row]:
 
     with ThreadPoolExecutor(workers) as pool:
         return list(pool.map(one, written))
+
+
+def no_answer(suite: Suite, error: str) -> dict[str, Result]:
+    """A crash fails every check. An empty answer would pass those that only look for bad content."""
+    failed = Result(False, f"the system failed: {error}")
+    return {name: failed for name in (*suite.checks, *([JUDGE] if suite.judge else []))}
 
 
 def check(suite: Suite, case: Case, answer: str) -> dict[str, Result]:

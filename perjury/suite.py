@@ -1,6 +1,7 @@
 """Read a suite: the questions, the AI system that answers them, and the checks."""
 
 import json
+import re
 import subprocess
 from collections.abc import Callable
 from dataclasses import dataclass
@@ -11,11 +12,12 @@ import yaml
 
 from perjury import checks
 from perjury.checks import Case, Check
-from perjury.judge import QUESTION, Judge
+from perjury.judge import QUESTION, STYLES, Judge
 from perjury.models import Model
 
 FOLDER = ".perjury"
 KEYS = {"cases", "system", "checks", "judge", "repeat"}
+JUDGE_KEYS = {"model", "url", "key_env", "options", "timeout"}
 
 
 class SuiteError(ValueError):
@@ -39,7 +41,12 @@ class Suite:
     def load(cls, file: Path) -> "Suite":
         if not file.exists():
             raise SuiteError(f"{file} does not exist")
-        config = yaml.safe_load(file.read_text("utf-8")) or {}
+        try:
+            config = yaml.safe_load(file.read_text("utf-8")) or {}
+        except yaml.YAMLError as error:
+            raise SuiteError(f"{file.name} is not valid YAML: {error}") from None
+        if not isinstance(config, dict):
+            raise SuiteError(f"{file.name} needs settings such as 'cases: questions.jsonl'")
         if unknown := set(config) - KEYS:
             raise SuiteError(f"{file.name}: unknown setting {', '.join(sorted(unknown))}")
         if "cases" not in config:
@@ -61,6 +68,10 @@ def read_cases(file: Path) -> list[Case]:
     for i, row in enumerate(read_lines(file), 1):
         if "question" not in row:
             raise SuiteError(f"{file.name}, line {i}: a case needs a question")
+        try:
+            re.compile(row.get("expect") or "")
+        except re.error as error:
+            raise SuiteError(f"{file.name}, line {i}: 'expect' is not a valid pattern: {error}") from None
         known = {k: row[k] for k in ("question", "source", "expect", "answer") if row.get(k)}
         cases.append(Case(id=str(row.get("id", i)), tags=tuple(row.get("tags", ())), **known))
     if len({c.id for c in cases}) < len(cases):
@@ -101,6 +112,10 @@ def read_judge(config: dict, folder: Path) -> Judge:
     threshold = float(config.pop("threshold", 0.5))
     if "model" not in config:
         raise SuiteError("the judge needs a model")
+    if unknown := set(config) - JUDGE_KEYS:
+        raise SuiteError(f"judge: unknown setting {', '.join(sorted(unknown))}")
+    if style not in STYLES:
+        raise SuiteError(f"judge: unknown style {style!r}, use {' or '.join(STYLES)}")
     model = Model(config.pop("model"), cache=folder / FOLDER / "cache.jsonl", **config)
     return Judge(model, prompt, style, threshold)
 

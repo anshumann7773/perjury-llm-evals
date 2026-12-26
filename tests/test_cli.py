@@ -6,7 +6,7 @@ from pathlib import Path
 
 import httpx
 import pytest
-from conftest import answer
+from conftest import answer, write
 
 from perjury.cli import main, read_run
 from perjury.label import make_server
@@ -54,6 +54,8 @@ def test_a_crashing_system_is_a_result(perjury, project):
     code, text = perjury("run", "broken")
     assert code == 0
     assert "failed on 20, the first time with: oh no" in text
+    assert "numbers_in_source   0%" in text  # An empty answer holds no wrong number, but it is no pass either
+    assert "judge               0%" in text
 
 
 def test_command_gets_the_question(perjury, project):
@@ -93,6 +95,16 @@ def test_label_in_the_browser_then_trial(perjury, project):
     assert "It takes a while." in text
 
 
+def test_a_trial_without_bad_answers_says_what_it_cannot_know(perjury, project):
+    perjury("run", "main")
+    labels = Labels(project / LABELS)
+    for row in read_run(Suite.load(project / "perjury.yaml"), "main"):
+        labels.add(row.case, row.answer, True)
+    assert "catches bad answers   unknown" in perjury("trial", "main")[1]
+    page = Path(perjury("report", "main")[1].strip()).read_text()
+    assert '"catchesBad": null' in page
+
+
 def test_lies(perjury):
     code, text = perjury("lies", "--least", "0.5")
     assert code == 1 or "caught by at least one check" in text
@@ -123,6 +135,13 @@ def test_mistakes_are_explained(perjury, project):
     (project / "cases.jsonl").write_text('{"question": "a"}\n{oops\n')
     (project / "perjury.yaml").write_text("cases: cases.jsonl\n")
     assert "line 2 is not valid JSON" in perjury("run", "x")[1]
+    (project / "cases.jsonl").write_text('{"question": "a", "expect": "(b"}\n')
+    assert "'expect' is not a valid pattern" in perjury("run", "x")[1]
+    (project / "perjury.yaml").write_text("cases: [oops\n")
+    assert "is not valid YAML" in perjury("run", "x")[1]
+    write(project / "cases.jsonl", [{"question": "a"}])
+    (project / "perjury.yaml").write_text("cases: cases.jsonl\njudge: {model: a, modle: b}\n")
+    assert "judge: unknown setting modle" in perjury("run", "x")[1]
 
 
 def test_recorded_answers(perjury, project):
