@@ -100,7 +100,7 @@ judge:
 
 | Command | What it does |
 |---|---|
-| `perjury run NAME` | Asks every question and checks the answers. A second run costs nothing for what didn't change. |
+| `perjury run NAME` | Asks every question and checks the answers. The judge's verdicts are kept, so it only reads answers that changed. |
 | `perjury compare OLD NEW` | Says worse, better or can't tell. Exits with 1 if something got worse, so it can stop a pull request. |
 | `perjury label NAME` | Opens a page where you read 50 random answers and press good or bad. |
 | `perjury trial NAME` | Compares the judge with your labels, and estimates the real share of good answers. |
@@ -161,7 +161,7 @@ flowchart LR
 | [`studies/`](studies) | Everything behind the numbers above, from the data to the website |
 
 ```bash
-pip install -e ".[dev]" && pytest      # 81 tests, a few seconds, no model needed
+pip install -e ".[dev]" && pytest      # 82 tests, a few seconds, no model needed
 python studies/analyse.py              # needs data/items.jsonl from studies/items.py
 bash studies/colab.sh                  # runs the judges again on a free Colab GPU
 ```

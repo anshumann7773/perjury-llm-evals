@@ -14,7 +14,7 @@ Most teams look at a few answers and go with their feeling. **Evals** are the al
 
 ## The catch
 
-The judge is an AI too, and it makes mistakes too. If it waves through one wrong answer in four, a report that says "95% good" may mean 80%. The number looks exact and is wrong, which is worse than having no number.
+The judge is an AI too, and it makes mistakes too. If it waves through three wrong answers in four, a report that says "95% good" may mean 80%. The number looks exact and is wrong, which is worse than having no number.
 
 That is why this project is called Perjury: before a witness counts, somebody has to check that witness. There are two ways to do it, and Perjury has both.
 

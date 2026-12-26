@@ -3,7 +3,7 @@
     python studies/items.py
 
 Three sets:
-  twins     221 questions about GitLab's handbook, each with a right and a wrong answer written by hand
+  twins     221 questions about GitLab's handbook, each with a right and a wrong answer written for this test
   lies      the right answers again, damaged by rule (perjury/lies.py)
   ragtruth  answers of six language models, checked by people (Niu et al. 2024, arXiv 2401.00396)
 """
