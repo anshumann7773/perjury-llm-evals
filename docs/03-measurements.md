@@ -90,7 +90,7 @@ Now pretend that people had read only 50 answers per product. This was drawn 1,0
 
 Taken alone, the first two would count as real. After correcting for three comparisons, none does.
 
-**[Nightshift](https://github.com/anshumann7773/nightshift-agents)** lets a team of AI agents write code. On 42 tasks the team solved 35, and so did a single agent: 4 fixed, 4 broken. With 42 tasks only a change of 20 points or more would have shown up, so this doesn't prove that they are equally good.
+**[Nightshift](https://github.com/anshumann7773/nightshift-agents)** lets a team of AI agents repair a payments system when it breaks. In 42 test runs the team solved 35, and so did a single agent: 4 fixed, 4 broken. With 42 runs only a change of 20 points or more would have shown up, so this doesn't prove that they are equally good.
 
 How many questions it takes, if one in five flips between versions:
 
