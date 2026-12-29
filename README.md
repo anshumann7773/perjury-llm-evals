@@ -174,4 +174,4 @@ bash studies/colab.sh                  # runs the judges again on a free Colab G
 
 The code is MIT. The example questions quote [GitLab's handbook](https://gitlab.com/gitlab-com/content-sites/handbook) (MIT). The human verdicts are from [RAGTruth](https://github.com/ParticleMedia/RAGTruth) (MIT, [paper](https://arxiv.org/abs/2401.00396)). The website uses the typeface Archivo (OFL).
 
-I built this project with the help of an AI coding assistant.
+Built with help from AI tools.
