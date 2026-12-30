@@ -30,7 +30,7 @@ I gave four AI judges 2,758 answers whose truth is known: planted lies, and real
 - **The best lie catcher was the worst judge.** Gemma catches nearly every lie because it objects to almost everything. No single test shows that, so Perjury has two: planted lies and human labels.
 - **50 answers read by a person beat three of the four judges** that read all of them: 3.6 points off. Both combined are never worse here and at best a little better (3.1).
 - **The textbook correction loses to plain counting.** Adjusting the judge's number with 50 labels was further off than using the 50 labels alone, for every judge.
-- **Two "real" differences in my own project weren't.** [grounded-rag](https://github.com/anshumann7773/grounded-rag) looked worse with larger models (p = 0.03). After allowing for three comparisons, that is no longer certain.
+- **Two "real" differences in my own project may be luck.** [grounded-rag](https://github.com/anshumann7773/grounded-rag) looked worse with larger models (p = 0.03). After allowing for three comparisons, that is no longer certain.
 
 ![Which lies get past which judge, and how far a judge's percentages are from what people say](docs/images/findings.png)
 
